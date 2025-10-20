@@ -1,0 +1,7 @@
+Here is the Node Map I made to roughly show how my map will be laid out in the most simplest and basic way.
+
+<img width="1122" height="952" alt="image" src="https://github.com/user-attachments/assets/f0ea1b7a-fcc6-4eed-a7f8-ed8a18c5f106" />
+
+My initial plan for the layout is as follows: both team spawnrooms directly connect to the main combat area, immediately allowing for conflict if players so choose. All 3 control points are connected to this main area, with choke points in between to create an attacking/defending dynamic between the teams, depending on which team controls which point. Each team has one "home" point, as seen with Point B and Point C being clearly more favoured towards Team 1 and Team 2 respectively. Point A is therefore a "neutral" point, expected to frequently be captured by each team on and off, with no choke to make fighting there more fluid and open. A secondary combat area is connected to Points B and C, to give a different sort of environment for players to fight in, likely more compact that the main combat area.
+
+Each combat area, control point, choke point, team spawnroom, and corresponding pathways will be wholly unique in their local layouts, allowing for a more dynamic and engaging gameplay loop, and to prevent the map from feeling too symmetrical.
