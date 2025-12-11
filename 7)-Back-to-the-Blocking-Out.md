@@ -1,1 +1,1 @@
-d
+With the feedback from my second playtest, I was, for the most part, stumped on how to improve the map and quell my players's complaints. I went back to my mock-up and spent a while deliberating what to do, until I landed on an idea that knocked out a few birds with one stone.
