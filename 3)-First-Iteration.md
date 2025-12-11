@@ -24,7 +24,7 @@ I created two front rooms, both fairly bare for now, though one has a staircase 
 
 Said upper floor is a singular larger room, comprised of a few open jail cells and a large hole in the side of the building, providing cover and another exit out of the interior respectively.
 
-
+<img width="1720" height="720" alt="image" src="https://github.com/user-attachments/assets/478fb10c-b2a3-43d0-bdf9-89cc15fd70e1" />
 
 There are also two back rooms in the interior, one decked out as a communal table of sorts with overturned stools providing crouch-cover...
 
