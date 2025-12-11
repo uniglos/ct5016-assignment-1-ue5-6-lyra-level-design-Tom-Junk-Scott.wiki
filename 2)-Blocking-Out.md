@@ -8,4 +8,4 @@ I then moved onto blocking out and mapping the layout of my level. I wanted diff
 
 I vaguely scattered spawn points and weapon spawners where I generally envisioned them to be, trying to keep them relatively spread out in order to prevent spawncamping or weapon spawners getting in the way of combat.
 
-I ommitted the inclusion of health packs, as I felt they would get in the way of the main objective of the game mode, that being to fight and kill and die. Players spending time running around trying to heal is time they could spend playing the game.
+I omitted the inclusion of health packs, as I felt they would get in the way of the main objective of the game mode, that being to fight and kill and die. Players spending time running around trying to heal is time they could spend playing the game.
