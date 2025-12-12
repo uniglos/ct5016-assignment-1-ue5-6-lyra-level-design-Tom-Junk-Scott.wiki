@@ -12,7 +12,7 @@ I created a helm, serving as an elevated platform in the main combat area.
 
 <img width="1720" height="720" alt="image" src="https://github.com/user-attachments/assets/a0850ece-859b-4bdc-9cdf-cb9b1231eade" />
 
-I filled the cargo hold below with larger crates than above, and stacked them in certain ways to create more interesting, tighter and trickier geometry. Jump pads were placed under the entrances for anyone who would wish to leave the cargo hold.
+I filled the cargo hold below with larger crates than above, and stacked them in certain ways to create more interesting, tighter and trickier geometry. Jump pads were placed under the entrances for anyone who would wish to leave the cargo hold. There is also a net launcher weapon atop some stacked crates, an incentive for players to go down into the hold and fight there.
 
 <img width="1720" height="720" alt="image" src="https://github.com/user-attachments/assets/055dc58b-e236-42c8-957d-5b664ae5ad5c" />
 
